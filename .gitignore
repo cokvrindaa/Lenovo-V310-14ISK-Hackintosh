@@ -1,0 +1,10 @@
+# macOS / Windows metadata
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# OpenCore logs & temporary files
+opencore-*.txt
+*.log
+*.bak
